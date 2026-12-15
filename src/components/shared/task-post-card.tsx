@@ -200,9 +200,6 @@ export function TaskPostCard({
         <div className="flex flex-1 flex-col p-5">
           <h3 className="line-clamp-2 text-xl font-semibold leading-snug text-[#111827]">{post.title}</h3>
           <p className="mt-3 line-clamp-3 text-sm leading-7 text-slate-600">{getExcerpt(content.description || post.summary, 165) || 'Read the full release.'}</p>
-          <div className="mt-4 text-xs text-slate-500">
-            {new Date(post.publishedAt || post.createdAt || Date.now()).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
-          </div>
           <div className="mt-auto pt-4 text-sm font-semibold text-[#C40C0C]">Read release</div>
         </div>
       </Link>
